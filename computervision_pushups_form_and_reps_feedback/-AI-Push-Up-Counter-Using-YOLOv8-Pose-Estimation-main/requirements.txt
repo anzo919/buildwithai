@@ -1,0 +1,21 @@
+# Core dependencies
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Computer Vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# YOLOv8 and Ultralytics
+ultralytics>=8.0.0
+
+# Optional: For better performance
+pillow>=9.5.0
+
+# GUI Dependencies (for pushup_counter_gui.py)
+# Note: tkinter comes with Python by default on most systems
+
+# Optional: For audio feedback
+pyttsx3>=2.90
+
